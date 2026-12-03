@@ -1,3 +1,6 @@
+# Why this line wins: concrete detail (the spending summary), a vivid
+# everyday scenario (opening your bank app), and a twist that escalates
+# from "yikes" to the app giving up on you entirely by logging you out.
 import os
 
 ENTRY = "My bank app sent me a spending summary that just said 'yikes' — then logged me out."

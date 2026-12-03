@@ -11,3 +11,7 @@
 ## Why this line
 
 One breath, one scene, two twists: the app that is supposed to help you manage money gives up on judging you with a single word — and then gives up on you entirely by logging you out. Concrete detail (the spending summary), a vivid everyday scenario (opening your bank app), and an escalation at the end (from "yikes" to abandonment). Chosen from a 22-candidate pairwise tournament as the sharpest, freshest, most self-contained one-liner.
+
+## The tournament
+
+22 candidates were considered in a pairwise tournament before this line won. Among the fallen finalists: a therapist who laughed so hard she forgot to bill the session, and a smart fridge that judged the midnight pizza.
